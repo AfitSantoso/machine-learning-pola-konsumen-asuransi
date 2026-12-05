@@ -1,0 +1,12 @@
+{
+  "day": 4,
+  "files": {
+    "day4-event-cohort-analysis/outputs/HASIL.md": "c2e3d8dc7920c470063c8c0902a8c18342173a60eb04180b3a6921589b2cd84f",
+    "day4-event-cohort-analysis/outputs/event_churn.png": "6983671db01ea8ebd97290044cf882bb42921e87904e0480008a6b55f8a56ad1",
+    "day4-event-cohort-analysis/outputs/first_promo_exposure.csv": "c849aecf53df955d8c4c8faf7c508ce359204659802f23acbaf67213b8a877b2",
+    "day4-event-cohort-analysis/outputs/inception_survival.csv": "ab8819a147a10049bd786348f659782c277f32cd238f69c17d56cf944f34687f",
+    "day4-event-cohort-analysis/outputs/promo_experiment.csv": "099a84d238f6b97777052e92e9d8af9b6305d6f9e7cf5d67adc14552e798ad45",
+    "day4-event-cohort-analysis/outputs/segments.csv": "87e80755a315c61786085619eda6e3db5d2f447707ff8a03a828b4f506539404"
+  },
+  "previous_stage": "d4cf7b83dfccdc539c12175322f1c5bd6a815eadd421a34942b35f26c21cbdbb"
+}

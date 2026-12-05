@@ -1,0 +1,49 @@
+{
+  "numeric": [
+    "age",
+    "tenure_months",
+    "premium_idr",
+    "premium_change_pct",
+    "economic_stress_index",
+    "months_to_renewal",
+    "late_payments_3m",
+    "complaints_3m",
+    "claims_3m",
+    "days_since_contact",
+    "app_sessions_1m",
+    "premium_to_income",
+    "renewal_payment_interaction",
+    "children_count",
+    "second_child_recent",
+    "claims_12m",
+    "observed_history_months",
+    "no_claim_full_year",
+    "promo_received"
+  ],
+  "categorical": [
+    "region",
+    "product",
+    "income_band",
+    "event_name"
+  ],
+  "target": "churn_next_month",
+  "forbidden": [
+    "customer_id",
+    "label_end_date",
+    "paid_full_next_month",
+    "collected_next_month_idr",
+    "churn_next_month"
+  ],
+  "acquisition_features": [
+    "new_policies_lag1",
+    "new_policies_lag4",
+    "leads_lag1",
+    "search_index_lag1",
+    "referrals_lag1",
+    "campaign_lag2",
+    "campaign_planned",
+    "season_sin",
+    "season_cos",
+    "region"
+  ]
+}

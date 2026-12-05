@@ -1,0 +1,10 @@
+{
+  "day": 3,
+  "files": {
+    "day3-EDA/outputs/HASIL.md": "ab4e3ae11614a2920ac0c0ae435bd5f4c58c693208e6b6dcdc77d865b6bb59dd",
+    "day3-EDA/outputs/event_income.csv": "2a0949cc27b0000403fc02b58bbf93e2ea601a428602e1228e5a775a53c102e4",
+    "day3-EDA/outputs/monthly_kpi.csv": "385347a27df23fd80285f7297ee96f28b34c876b1d8b4d797f465274a76d3b45",
+    "day3-EDA/outputs/portfolio_trend.png": "09de6ef851f78e99da74810b66f52d1131ca3db65e246352868072601bdb6e03"
+  },
+  "previous_stage": "de7282b1f5a1bc7c2994d65ecba8ab0eb3286f7827b40a34b1ab14891296a7c8"
+}

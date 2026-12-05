@@ -1,5 +1,18 @@
 # Insurance Behavior Lab — EDA sampai Machine Learning
 
+**Jalur mengajar 8 pertemuan tersedia:** buka [panduan workshop 8 hari](WORKSHOP_8_PERTEMUAN.md).
+Materi Markdown, raw data yang diperkaya konteks event Indonesia, kode per tahap,
+dan output tersusun pada folder `day1-...` sampai `day8-...`.
+Lihat [dashboard akhir](day8-business-insights/outputs/dashboard.html) dan
+[memo bisnis](day8-business-insights/outputs/BUSINESS_MEMO.md), atau buat ulang dengan:
+
+```bash
+python -m insurance_lab.workshop --all
+```
+
+Jalur ini menggunakan dataset sintetis tersendiri. Perintah `build_case.py` dan materi
+di bawah tetap merujuk pipeline awal; jangan mencampur angka kedua jalur.
+
 Paket praktikum profesional berbahasa Indonesia untuk menyelidiki tiga pertanyaan:
 premi bulanan naik 10% tetapi churn tidak langsung meningkat, churn melonjak beberapa waktu
 kemudian, serta campaign sepi sementara pendaftaran ramai pada waktu lain.

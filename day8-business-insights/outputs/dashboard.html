@@ -1,0 +1,338 @@
+<!doctype html><html lang="id"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Insurance Business Review</title>
+<style>body{font:16px system-ui;background:#f1f5f9;color:#122c3b;margin:0}main{max-width:1140px;margin:auto;padding:32px}
+header,section{background:white;border-radius:16px;padding:24px;margin:18px 0;overflow:auto}
+h1,h2{color:#076b77}.tag{color:#9b3425;font-weight:bold}table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{padding:10px;text-align:left;border-bottom:1px solid #ddd}img{width:100%;max-width:1000px}a{color:#076b77}</style>
+<main><header><p class="tag">SIMULASI • BUKAN DATA NASABAH NYATA</p><h1>Insurance Business Review</h1>
+<p>AP 0.055 | Lift top10 3.05× | Prioritas 203 polis</p>
+<p>Pilot retensi berdasarkan kebutuhan dan evaluasi dengan kelompok kontrol.</p>
+<a href="BUSINESS_MEMO.md">Memo lengkap</a> · <a href="action_list.csv">Action list CSV</a></header>
+<section><h2>Tren churn dan pembayaran</h2><img src="../../day3-EDA/outputs/portfolio_trend.png" alt="Tren churn dan tidak bayar penuh">
+<table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>snapshot_date</th>
+      <th>active_policies</th>
+      <th>churned</th>
+      <th>churn_rate</th>
+      <th>paid_rate</th>
+      <th>collected_idr</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-04-01</td>
+      <td>2254</td>
+      <td>40</td>
+      <td>0.0177</td>
+      <td>0.9468</td>
+      <td>1193700200</td>
+    </tr>
+    <tr>
+      <td>2026-05-01</td>
+      <td>2214</td>
+      <td>43</td>
+      <td>0.0194</td>
+      <td>0.9381</td>
+      <td>1159903800</td>
+    </tr>
+    <tr>
+      <td>2026-06-01</td>
+      <td>2171</td>
+      <td>36</td>
+      <td>0.0166</td>
+      <td>0.9433</td>
+      <td>1142076100</td>
+    </tr>
+    <tr>
+      <td>2026-07-01</td>
+      <td>2135</td>
+      <td>66</td>
+      <td>0.0309</td>
+      <td>0.9274</td>
+      <td>1105123800</td>
+    </tr>
+    <tr>
+      <td>2026-08-01</td>
+      <td>2069</td>
+      <td>41</td>
+      <td>0.0198</td>
+      <td>0.9386</td>
+      <td>1084139100</td>
+    </tr>
+    <tr>
+      <td>2026-09-01</td>
+      <td>2028</td>
+      <td>24</td>
+      <td>0.0118</td>
+      <td>0.9497</td>
+      <td>1073773800</td>
+    </tr>
+  </tbody>
+</table></section><section><h2>Event dan pembayaran</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>dimension</th>
+      <th>segment</th>
+      <th>exposures</th>
+      <th>unique_customers</th>
+      <th>churned</th>
+      <th>churn_rate</th>
+      <th>paid_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>event_name</td>
+      <td>Akhir_tahun</td>
+      <td>7663</td>
+      <td>3464</td>
+      <td>134</td>
+      <td>0.0175</td>
+      <td>0.9405</td>
+    </tr>
+    <tr>
+      <td>event_name</td>
+      <td>Kemerdekaan</td>
+      <td>9941</td>
+      <td>3644</td>
+      <td>210</td>
+      <td>0.0211</td>
+      <td>0.9312</td>
+    </tr>
+    <tr>
+      <td>event_name</td>
+      <td>Ramadan_Lebaran</td>
+      <td>10170</td>
+      <td>3790</td>
+      <td>112</td>
+      <td>0.0110</td>
+      <td>0.9569</td>
+    </tr>
+    <tr>
+      <td>event_name</td>
+      <td>Reguler</td>
+      <td>76026</td>
+      <td>3985</td>
+      <td>1283</td>
+      <td>0.0169</td>
+      <td>0.9428</td>
+    </tr>
+    <tr>
+      <td>event_name</td>
+      <td>Tahun_ajaran_baru</td>
+      <td>10063</td>
+      <td>3688</td>
+      <td>257</td>
+      <td>0.0255</td>
+      <td>0.9254</td>
+    </tr>
+  </tbody>
+</table>
+<p>Perbandingan event bersifat deskriptif. Retention dan pembayaran memiliki definisi berbeda.</p></section>
+<section><h2>Eksperimen promo sintetis</h2><p>Selisih churn -0.62 pp;
+95% CI [-1.29, 0.06]. mencakup nol.</p>
+<p>Randomisasi pada nasabah; hanya paparan Lebaran pertama. Tidak mengukur efek kausal Lebaran.</p></section>
+<section><h2>Keluarga dan histori klaim</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>dimension</th>
+      <th>segment</th>
+      <th>exposures</th>
+      <th>unique_customers</th>
+      <th>churned</th>
+      <th>churn_rate</th>
+      <th>paid_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>second_child_recent</td>
+      <td>0</td>
+      <td>112998</td>
+      <td>4000</td>
+      <td>1954</td>
+      <td>0.0173</td>
+      <td>0.9416</td>
+    </tr>
+    <tr>
+      <td>second_child_recent</td>
+      <td>1</td>
+      <td>865</td>
+      <td>303</td>
+      <td>42</td>
+      <td>0.0486</td>
+      <td>0.9156</td>
+    </tr>
+  </tbody>
+</table><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>dimension</th>
+      <th>segment</th>
+      <th>exposures</th>
+      <th>unique_customers</th>
+      <th>churned</th>
+      <th>churn_rate</th>
+      <th>paid_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>no_claim_full_year</td>
+      <td>0</td>
+      <td>43840</td>
+      <td>2751</td>
+      <td>630</td>
+      <td>0.0144</td>
+      <td>0.9438</td>
+    </tr>
+    <tr>
+      <td>no_claim_full_year</td>
+      <td>1</td>
+      <td>25765</td>
+      <td>2573</td>
+      <td>675</td>
+      <td>0.0262</td>
+      <td>0.9329</td>
+    </tr>
+  </tbody>
+</table>
+<p>Asosiasi sintetis. Alasan psikologis memerlukan survei.</p></section>
+<section><h2>Skenario bisnis</h2><img src="business_scenarios.png" alt="Sensitivitas nilai bersih hipotetis">
+<p>Margin 20%, biaya kontak Rp15.000; efek penyelamatan adalah asumsi. Bukan ROI aktual.</p></section>
+<section><h2>Daftar review historis</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>customer_id</th>
+      <th>snapshot_date</th>
+      <th>score</th>
+      <th>suggested_review</th>
+      <th>premium_idr</th>
+      <th>assumed_annual_margin_idr</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2908</td>
+      <td>2026-09-01</td>
+      <td>0.3600</td>
+      <td>Review kebutuhan keluarga</td>
+      <td>891000</td>
+      <td>2,138,400.0000</td>
+    </tr>
+    <tr>
+      <td>3863</td>
+      <td>2026-09-01</td>
+      <td>0.2468</td>
+      <td>Bantuan pembayaran</td>
+      <td>621500</td>
+      <td>1,491,600.0000</td>
+    </tr>
+    <tr>
+      <td>1107</td>
+      <td>2026-09-01</td>
+      <td>0.1972</td>
+      <td>Bantuan pembayaran</td>
+      <td>347600</td>
+      <td>834,240.0000</td>
+    </tr>
+    <tr>
+      <td>3741</td>
+      <td>2026-09-01</td>
+      <td>0.1915</td>
+      <td>Bantuan pembayaran</td>
+      <td>809600</td>
+      <td>1,943,040.0000</td>
+    </tr>
+    <tr>
+      <td>1568</td>
+      <td>2026-09-01</td>
+      <td>0.1631</td>
+      <td>Tinjau keluhan</td>
+      <td>213400</td>
+      <td>512,160.0000</td>
+    </tr>
+    <tr>
+      <td>2322</td>
+      <td>2026-09-01</td>
+      <td>0.1597</td>
+      <td>Tinjau keluhan</td>
+      <td>866800</td>
+      <td>2,080,320.0000</td>
+    </tr>
+    <tr>
+      <td>1302</td>
+      <td>2026-09-01</td>
+      <td>0.1419</td>
+      <td>Tinjau keluhan</td>
+      <td>234300</td>
+      <td>562,320.0000</td>
+    </tr>
+    <tr>
+      <td>3663</td>
+      <td>2026-09-01</td>
+      <td>0.1324</td>
+      <td>Review kebutuhan keluarga</td>
+      <td>316800</td>
+      <td>760,320.0000</td>
+    </tr>
+    <tr>
+      <td>163</td>
+      <td>2026-09-01</td>
+      <td>0.1250</td>
+      <td>Bantuan pembayaran</td>
+      <td>440000</td>
+      <td>1,056,000.0000</td>
+    </tr>
+    <tr>
+      <td>2236</td>
+      <td>2026-09-01</td>
+      <td>0.1243</td>
+      <td>Bantuan pembayaran</td>
+      <td>484000</td>
+      <td>1,161,600.0000</td>
+    </tr>
+    <tr>
+      <td>3737</td>
+      <td>2026-09-01</td>
+      <td>0.1139</td>
+      <td>Tinjau keluhan</td>
+      <td>574200</td>
+      <td>1,378,080.0000</td>
+    </tr>
+    <tr>
+      <td>209</td>
+      <td>2026-09-01</td>
+      <td>0.1136</td>
+      <td>Tinjau keluhan</td>
+      <td>363000</td>
+      <td>871,200.0000</td>
+    </tr>
+    <tr>
+      <td>399</td>
+      <td>2026-09-01</td>
+      <td>0.1061</td>
+      <td>Tinjau keluhan</td>
+      <td>212300</td>
+      <td>509,520.0000</td>
+    </tr>
+    <tr>
+      <td>1602</td>
+      <td>2026-09-01</td>
+      <td>0.1011</td>
+      <td>Bantuan pembayaran</td>
+      <td>433400</td>
+      <td>1,040,160.0000</td>
+    </tr>
+    <tr>
+      <td>252</td>
+      <td>2026-09-01</td>
+      <td>0.0972</td>
+      <td>Bantuan pembayaran</td>
+      <td>768900</td>
+      <td>1,845,360.0000</td>
+    </tr>
+  </tbody>
+</table><p>Tanpa label masa depan dalam action list.</p></section></main></html>

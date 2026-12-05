@@ -1,0 +1,16 @@
+{
+  "day": 7,
+  "files": {
+    "day7-evaluation/outputs/HASIL.md": "24765705453f3a048cf7f85a24bddc083e6208f05ea36bf478f19634e998e7f7",
+    "day7-evaluation/outputs/acquisition_test.csv": "5e8a15cd7a01deb63096b8b6dcbae399510954ace312b49b077c16b0c193f80a",
+    "day7-evaluation/outputs/acquisition_test_metrics.csv": "a494bfe22ca1a3025d132d93454bc79bff08d00d74fc18300ccac94c9f23f8df",
+    "day7-evaluation/outputs/calibration.csv": "cdc67186aa5e4bf584da93b7cf666be0ec2b3f3cbb487fdbb4c966dde5d7d8e1",
+    "day7-evaluation/outputs/calibration.png": "5a875d345a88c606d43cf40cac6b7871ec1b76280cfa5581e0f454967b64de99",
+    "day7-evaluation/outputs/confusion_matrix.csv": "686dab9a05b40ff02f0991662ecd61df66292d6b12e7de1761db1476aa58b8c8",
+    "day7-evaluation/outputs/customer_bootstrap.csv": "8c8d9c9633a137446396c0abefb9efe2e0e396706539bfa5d032be14914e643c",
+    "day7-evaluation/outputs/test_metrics.csv": "f7a32e501523dfe0d9ae6c57af84a5a8fc8e5db916a54fc3f6ce954a2d116ab5",
+    "day7-evaluation/outputs/test_predictions.csv": "b6ea2f6583d27093f068263acc3b852c4dfc43ca44a39cdfc6a4cf7491f0cb89",
+    "day7-evaluation/outputs/test_subgroups.csv": "e266e01486a82b7f3f8877513070536ce8d9fb4e5a2f43210f44469994396b2f"
+  },
+  "previous_stage": "ea12c722e50d63a3aa1f703ed4db50b9f3f9b2523ff335829d5773468b0f604b"
+}

@@ -1,0 +1,13 @@
+{
+  "day": 6,
+  "files": {
+    "day6-modeling/outputs/HASIL.md": "ae0b8b6ea1f27f36627f22a85376080414a746e2d5ea6fee1a374078fda24413",
+    "day6-modeling/outputs/acquisition_model.joblib": "6ef12d9ebc5677cdbee11f91d0dca2db36f4e82cef6531d80a32801b8d38ac26",
+    "day6-modeling/outputs/acquisition_validation.csv": "424528ec97e41f5b8e9bd995bd2e516b45a443eb5694f3a76ffb07b82316226d",
+    "day6-modeling/outputs/churn_model.joblib": "3d5f80462762715f5ec3df3f2c01d25c0da3292fd11ded1f07c3462e50296304",
+    "day6-modeling/outputs/importance.png": "25e276dbbd8984f998b02121a434001bead0be576c540be7f2015d5794965401",
+    "day6-modeling/outputs/validation_importance.csv": "4769737763e9ed1adb0ef3cdfb46e8dc479ddcab5fba587cc38af6f8ff1204cc",
+    "day6-modeling/outputs/validation_metrics.csv": "6e4148db12805ade8cf18cc9e76aa0dd53555585843318b1f41918ee03dc3700"
+  },
+  "previous_stage": "2b20f649fa82c5f7042a0ec5966ac1063c3166f7315b670839da8fa70861627c"
+}

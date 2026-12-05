@@ -1,0 +1,11 @@
+{
+  "day": 2,
+  "files": {
+    "day2-data-quality/outputs/HASIL.md": "3d0e0b1004f03b60299fa03311bb803d236cc78148d479e2fd297697425780da",
+    "day2-data-quality/outputs/audit.json": "eaf59206de79d7f1f146f099cb3ef1754d6c8b78f4890923885de70587cc7c8f",
+    "day2-data-quality/outputs/missingness.png": "95fb0b8c740b20c17a2d198aea80a3e8cf4a808aa448fe1b2f86349ab9416bfa",
+    "day2-data-quality/outputs/policy_clean.csv": "34909552a541f177fc97cce9835e1ad338ac6f4d1c6e0a06d4b0687cf41cf221",
+    "day2-data-quality/outputs/quality.csv": "03d2f4fabbb832d3794a9cc9bffddeef93b8cbd7b02c5f634e9251adbf129c29"
+  },
+  "previous_stage": "60b0fbd50d8248dd2b9e1804a0989d1b70721e0f2100450ee66a6b71c38fdd6e"
+}

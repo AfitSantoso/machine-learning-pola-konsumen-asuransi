@@ -1,0 +1,3 @@
+model,weekly_mae
+lag1_naive,21.045454545454547
+poisson_regression,12.12792140715232

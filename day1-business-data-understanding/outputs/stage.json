@@ -1,0 +1,12 @@
+{
+  "day": 1,
+  "files": {
+    "day1-business-data-understanding/outputs/HASIL.md": "ae67e63e8a720083089bb18f59112ff2c39e667a78ab43b1867ad5259d60fc93",
+    "day1-business-data-understanding/outputs/acquisition_raw.csv": "d4be3c5c41e9f666667145781ae4618c3dd45c7120e3b78b59d8db5b5d597031",
+    "day1-business-data-understanding/outputs/event_calendar.csv": "17df94e7432a96516c26bf3c93d95e93fb04fd8881eaa04aa5b4a55f36871ffb",
+    "day1-business-data-understanding/outputs/manifest.json": "5c102f5a9bebabe554bfc69e49fb7a143d5dd8dae39d1d4baa47c47391002b3f",
+    "day1-business-data-understanding/outputs/policy_raw.csv": "121690df6ea636295e43dcc5026f5b0a52e1194bcdeb8a5bcf2cb0bb2860f61b",
+    "day1-business-data-understanding/outputs/policy_schema.csv": "c2995ee0bd7d817dd3f37de37b488b92e1ef09ad4aa0f33bcc86b2900e618a0f"
+  },
+  "previous_stage": null
+}

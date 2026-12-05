@@ -1,0 +1,2 @@
+control_n,treated_n,control_churn,treated_churn,risk_difference,ci95_low,ci95_high,method
+1865,1925,0.014477211796246649,0.008311688311688312,-0.006165523484558337,-0.012935918385074564,0.0006048714159578904,First exposure per randomized customer; Wald normal CI

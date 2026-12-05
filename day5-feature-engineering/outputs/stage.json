@@ -1,0 +1,11 @@
+{
+  "day": 5,
+  "files": {
+    "day5-feature-engineering/outputs/HASIL.md": "43784771aa8df59ad9369151b306abae83feaa4722e230913051e8ad48ca2058",
+    "day5-feature-engineering/outputs/acquisition_features.csv": "b68117f035c29eb96004f07fe09f0ea67ac92e0b641147083693e73e52fa9af8",
+    "day5-feature-engineering/outputs/feature_contract.json": "63e7a01fa7ec3522be2b0540b4bad15e9f706e09e52b0cad427b9cf3b9d46e28",
+    "day5-feature-engineering/outputs/policy_features.csv": "c64d3a4373e7603aba1b3b39372a23e6b1f2d6b1034ebc789944b5efefd8304f",
+    "day5-feature-engineering/outputs/temporal_split.csv": "65ae7e4320cca5bc06c68ecd598d3f79563bf758f296172aea93abe992e6095a"
+  },
+  "previous_stage": "7931c9b86fba34448ed9a67a67e99e75686b1f035c64f182a1673ab24b3ebd8f"
+}

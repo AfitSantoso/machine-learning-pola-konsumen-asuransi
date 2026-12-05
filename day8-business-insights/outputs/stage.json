@@ -1,0 +1,12 @@
+{
+  "day": 8,
+  "files": {
+    "day8-business-insights/outputs/BUSINESS_MEMO.md": "792c558d6bb5d278c63525954d288e0deae3a7c7542602850f8cfed0fb32fa6d",
+    "day8-business-insights/outputs/HASIL.md": "2b3ad1d8b2359b65653d9c5190d9964c07d8a43170e9307828d2d1e900a727a4",
+    "day8-business-insights/outputs/action_list.csv": "80480e4b9af78b936f637149060ec16ba0cae38b7a397f267f43a7cf1b5dc664",
+    "day8-business-insights/outputs/business_scenarios.csv": "f671e89f7a0b4965995f1560aeef6bd1cea2d4b8f3e39477e2775b45adf2a519",
+    "day8-business-insights/outputs/business_scenarios.png": "1d47b70f1fc40bc0fa28ca8161d1e2fcaa2f776dedd2c994f8f67d4119977610",
+    "day8-business-insights/outputs/dashboard.html": "ffd1bf11ab1c429a73e583c55f01d25fdc959acbbc7e9435dda386ab81e68f0f"
+  },
+  "previous_stage": "f9ffffeeba4b6f590814ec5a551147cb94b766b47df03c344e758f0735fe2ff4"
+}
